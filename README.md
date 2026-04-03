@@ -14,8 +14,8 @@ A Laravel-based system to manage events and receive automated email reminders at
 
 1. **Clone the repository**
     ```bash
-    git clone <your-repo-url>
-    cd event-reminder-app
+    git clone https://github.com/numananwar789/EventReminderApp/
+    cd EventReminderApp
     ```
 2. **Install Dependencies**
     ```bash
